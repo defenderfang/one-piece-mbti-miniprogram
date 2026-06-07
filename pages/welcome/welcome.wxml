@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="badge">GRAND LINE · 人格航海</view>
+  <view class="title">海贼王 <text class="title-gold">MBTI</text> 航海测试</view>
+  <view class="subtitle">8 道题 · 测出你最像哪一位海贼</view>
+
+  <view class="card">
+    <text class="intro">伟大航路上，每个人都有自己的航行方式。回答 8 道简单问题，我们将根据 MBTI 四维度，为你匹配一位《海贼王》中的角色——看看你的灵魂更接近草帽团的谁！</text>
+    <button class="btn-primary" bindtap="onStart">扬帆起航 · 开始测试</button>
+  </view>
+
+  <view class="footer">仅供娱乐 · 非官方设定</view>
+</view>

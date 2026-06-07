@@ -1,0 +1,26 @@
+<view class="container">
+  <view class="card result-card">
+    <view class="wanted-tag">WANTED</view>
+    <view class="result-type">{{type}}</view>
+    <view class="result-name">{{character.name}}</view>
+    <view class="result-crew">{{character.crew}}</view>
+
+    <view class="traits">
+      <text class="trait" wx:for="{{character.traits}}" wx:key="*this">{{item}}</text>
+    </view>
+
+    <text class="result-desc">{{character.desc}}</text>
+
+    <view class="dim-grid">
+      <view class="dim-item" wx:for="{{dimensions}}" wx:key="label">
+        <text class="dim-label">{{item.label}}</text>
+        <text class="dim-val">{{item.value}}</text>
+      </view>
+    </view>
+
+    <button class="btn-primary" open-type="share">分享给好友</button>
+    <button class="btn-secondary" bindtap="onRetry">重新测试</button>
+  </view>
+
+  <view class="footer">仅供娱乐 · 人格与角色匹配为趣味解读</view>
+</view>

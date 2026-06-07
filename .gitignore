@@ -1,0 +1,30 @@
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 压缩包
+*.zip
+*.rar
+*.7z
+
+# 日志
+*.log
+
+# 依赖
+node_modules/
+miniprogram_npm/
+
+# 微信开发者工具
+.wechat-devtool/

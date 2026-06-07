@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="progress-wrap">
+    <view class="progress-label">
+      <text>第 {{current + 1}} / {{total}} 题</text>
+      <text>{{progressPct}}%</text>
+    </view>
+    <view class="progress-bar">
+      <view class="progress-fill" style="width: {{progressPct}}%;"></view>
+    </view>
+  </view>
+
+  <view class="card quiz-card">
+    <text class="q-num">QUESTION {{current + 1}}</text>
+    <text class="q-text">{{question.text}}</text>
+
+    <view class="options">
+      <view
+        wx:for="{{question.options}}"
+        wx:key="axis"
+        class="option"
+        data-axis="{{item.axis}}"
+        bindtap="onSelect"
+      >
+        <text class="option-letter">{{letters[index]}}.</text>
+        <text class="option-label">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+</view>
